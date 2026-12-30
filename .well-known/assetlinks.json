@@ -1,0 +1,12 @@
+[
+  {
+    "relation": ["delegate_permission/common.handle_all_urls"],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.abdelhadyfawzy.mizaniaty",
+      "sha256_cert_fingerprints": [
+        "38:F3:5C:A8:0A:94:27:52:06:AD:4F:F3:27:73:14:F8:98:E4:AC:9F:65:29:1F:77:85:1E:01:5A:55:71:02:CD"
+      ]
+    }
+  }
+]
